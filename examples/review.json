@@ -1,0 +1,34 @@
+{
+  "withdraw": ["north-atlas.en.2024", "north-atlas.fr.2024"],
+  "required_surfaces": ["catalog", "download-registry", "edge-manifest", "search"],
+  "editions": [
+    {
+      "id": "north-atlas.en.2024",
+      "aliases": ["/en/north-atlas", "/en/north-atlas-2024"],
+      "assets": ["north-atlas-en-2024.pdf", "atlas-cover.svg"]
+    },
+    {
+      "id": "north-atlas.fr.2024",
+      "aliases": ["/fr/atlas-du-nord"],
+      "assets": ["atlas-du-nord-2024.epub"]
+    },
+    {
+      "id": "north-atlas.en.2025",
+      "aliases": ["/en/north-atlas"],
+      "assets": ["north-atlas-en-2025.pdf", "atlas-cover.svg"]
+    }
+  ],
+  "coverage": [
+    {"surface": "catalog", "status": "complete"},
+    {"surface": "download-registry", "status": "complete"},
+    {"surface": "edge-manifest", "status": "complete"},
+    {"surface": "search", "status": "partial"}
+  ],
+  "references": [
+    {"surface": "catalog", "ref": "annual-archive/en", "kind": "edition", "value": "north-atlas.en.2024", "state": "inactive"},
+    {"surface": "catalog", "ref": "annual-current/en", "kind": "edition", "value": "north-atlas.en.2025", "state": "live"},
+    {"surface": "download-registry", "ref": "obj-19", "kind": "asset", "value": "atlas-du-nord-2024.epub", "state": "live"},
+    {"surface": "edge-manifest", "ref": "hero-latest", "kind": "asset", "value": "atlas-cover.svg", "state": "live"},
+    {"surface": "edge-manifest", "ref": "landing-latest", "kind": "alias", "value": "/en/north-atlas", "state": "live"}
+  ]
+}
